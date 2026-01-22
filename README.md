@@ -50,7 +50,11 @@ In another terminal:
 
 ```bash
 streamlit run streamlit_app.py
+
 ```
+## Running the frontend and backend project
+
+python run_all.py 
 
 Then open the URL that Streamlit prints (usually `http://localhost:8501`).
 
