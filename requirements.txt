@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+httpx
+langgraph
+langchain-openai
+langchain-community

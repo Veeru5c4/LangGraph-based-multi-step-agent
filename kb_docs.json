@@ -1,0 +1,17 @@
+[
+  {
+    "id": "doc-connection-1",
+    "title": "Fixing connection timeouts",
+    "content": "If users are seeing connection timeouts, first check overall network connectivity, then retry the request, and finally verify API keys and firewall rules."
+  },
+  {
+    "id": "doc-bug-500",
+    "title": "Handling 500 errors",
+    "content": "Internal server errors (HTTP 500) can often be transient. Recommend a short retry with backoff, then collect request IDs and logs and escalate to engineering if they persist."
+  },
+  {
+    "id": "doc-billing-sync",
+    "title": "Billing and usage sync delays",
+    "content": "Billing dashboards may be delayed by up to 15 minutes. If discrepancies persist longer than that, open a ticket with the billing team including account ID and time range."
+  }
+]
